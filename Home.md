@@ -63,3 +63,4 @@ l)  This  Framework  also   behave   like  AJAX   and  redirects   to  the  same
 
 m)   AJF   is  platform   Independent.   
 
+Duration of Project : Jan 2014 to Jan 2016.
